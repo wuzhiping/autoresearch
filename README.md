@@ -1,4 +1,5 @@
-# openclaw-autoresearch
+# autoresearch
+* [参考阅读](https://mp.weixin.qq.com/s/EgNzvWadJY6IKXEZ7WspaQ)
 
 Autonomous skill prompt optimizer based on Karpathy's autoresearch methodology.
 
